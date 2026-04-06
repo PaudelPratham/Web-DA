@@ -1,0 +1,556 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Albert Sans", sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+
+}
+
+.navbar {
+  
+  position: absolute;
+  top: 0%;
+  left: 0;
+  height: 72px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  
+  background: transparent;
+  justify-content: space-between;
+  padding: 0px 60px 0px 80px;
+  z-index: 10;
+  overflow: clip;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  margin-top: 16px;
+  height: 49px;
+  width: auto;
+  display: block;
+}
+
+.Links {
+  margin-top: 19px;
+  list-style: none;
+  padding-right: 10px;
+  margin: 0;
+  display: flex;
+  gap: 48px;
+  padding: 2px;
+  font-size: 18px;
+}
+
+.Links a {
+  font-weight: 250;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+
+.hero-overlay {
+  position: absolute;
+  margin-bottom: 120px;
+  inset: 0;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.44),
+    rgba(0, 0, 0, 0.504)
+  );
+  z-index: 2;
+}
+
+.hero-tittle h1 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 100px;
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 0 20px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.hero-tittle h1 {
+  font-size: 68px;
+  color: #ffffff;
+  
+}
+
+.hero-tittle h1 span {
+  font-size: 98px;
+  color: #ffffff;
+  
+}
+
+.Booking-card {
+  position: relative;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 80%;
+  max-width: 1100px;
+  height: 90px;
+
+  margin: 120px auto -45px; /* 👈 THIS is the key */
+  padding: 16px 20px;
+
+  background: #ffffff;
+  border-radius: 14px;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  gap: 8px;
+}
+
+
+.search {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search input {
+  width: 100%;
+  height: 48px;
+
+  padding: 0 16px;
+  font-size: 16px;
+
+  border-radius: 999px;
+  border: none;
+  outline: none;
+
+  background: #f2f4f6;
+}
+
+.search button {
+  height: 48px;
+  padding: 0 22px;
+
+  border-radius: 999px;
+  border: none;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  background: #e9ecef;
+  cursor: pointer;
+}
+.no-of-people {
+  padding-left: 70px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.no-of-people label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  white-space: nowrap;
+}
+
+.no-of-people input {
+  width: 80px;
+  height: 48px;
+
+  text-align: center;
+  font-size: 16px;
+
+  border-radius: 999px;
+  border: none;
+  outline: none;
+
+  background: #f2f4f6;
+}
+.booking-button {
+  flex-shrink: 0;
+}
+
+.booking-button button {
+  height: 52px;
+  padding: 0 34px;
+
+  border-radius: 999px;
+  border: none;
+
+  background: #1792cb; /* matches your hero accent */
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.booking-button button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px #1792cb;
+}
+
+
+.hero-subtittle  p {
+  position: relative;
+  z-index: 4;     
+  font-size: 18px;
+  font-weight: 250;
+  line-height: 1.7;
+  color: #ffffffe6;
+}
+
+.hotel {
+  position: relative;
+  padding-left: 40px;
+  margin-top: 130px;
+
+}
+
+.hotel h2 {
+  font-size: 88px;
+  margin-bottom: 60px;
+}
+
+.hotel span {
+  color: #1792cb;
+}
+
+.Reach-page {
+  
+  padding-left: 40px;
+  padding-top: 40px;
+  height: 100%;
+  margin-bottom: 100px;
+
+}
+
+.Reach-page h2 {
+  font-family: "Albert Sans", sans-serif;
+  font-size: 88px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+.Reach-page span {
+  color: #1792cb;
+}
+
+.Reach-content p {
+  display: flex;
+  /* margin-right: 380px; */
+  font-family: "Albert Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #555;
+  line-height: 1.9;
+}
+
+.Reach-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.body {
+  display: flex;
+  gap: 60px;
+}
+
+.mapofnepal {
+  max-width: 520px;
+  height: auto;
+  padding-top: 0px;
+  width: 400%;
+  height: auto;
+  max-width: 800px;
+  margin-top: 10px;
+  
+}
+
+.reach-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.footer{
+ 
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 19px 0 34px;
+  padding: 20px;
+  background: #1792cb;
+  border-top-left-radius: 9px;
+  border-top-right-radius: 9px;
+  width: 95%;
+  height: 80%;
+  color: white;
+
+}
+
+.footer__content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.footer img {
+  margin-top: 32px;
+  height: 92px;
+  margin-bottom: 28px;
+}
+
+.footer__brand h3 {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 19px;
+}
+
+.footer__brand p {
+  font-size: 15px;
+  line-height: 1.7;
+  opacity: 0.85;
+  max-width: 520px;
+  margin: 0 auto 36px;
+  padding-bottom: 10px;
+}
+
+.footer__links {
+  display: flex;
+  color: #f2f4f6;
+  text-decoration: none;
+  gap: 36px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 90px;
+  margin-bottom: 48px;
+
+}
+
+.footer__links a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+.footer__links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.footer__links a:hover {
+  opacity: 1;
+}
+
+.footer__links a:hover::after {
+  width: 100%;
+}
+
+.footer__meta {
+  font-size: 13px;
+  opacity: 0.75;
+  padding-top: 32px;
+  border-top: 1px solid #ffffff26;
+}
+
+.banner {
+  margin-left: 80px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 24px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+   .Booking-card {
+    flex-direction: column;
+    height: auto;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .search,
+  .no-of-people,
+  .booking-button {
+    width: 100%;
+  }
+
+  .booking-button button {
+    width: 100%;
+  }
+}
+/* ---------- Global motion tuning ---------- */
+* {
+  scroll-behavior: smooth;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  animation: slideDown 0.8s ease forwards;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ---------- Hero text ---------- */
+.hero-tittle h1 {
+  animation: fadeUp 1s ease 0.4s forwards;
+  opacity: 0;
+}
+
+.hero-subtittle p {
+  animation: fadeUp 1s ease 0.7s forwards;
+  opacity: 0;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ---------- Booking card entrance ---------- */
+.Booking-card {
+  animation: liftIn 1s ease 0.1s forwards;
+  opacity: 0;
+}
+
+@keyframes liftIn {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ---------- Inputs interaction ---------- */
+.search input,
+.no-of-people input {
+  transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.search input:focus,
+.no-of-people input:focus {
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(23,146,203,0.25);
+}
+
+/* ---------- Buttons ---------- */
+.search button {
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.search button:hover {
+  background: #dfe4ea;
+  transform: translateY(-1px);
+}
+
+/* ---------- Section headers ---------- */
+.hotel h2,
+.Reach-page h2 {
+  animation: fadeUp 1s ease forwards;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- Footer links micro-interaction ---------- */
+.footer__links a {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.footer__links a:hover {
+  transform: translateY(-2px);
+}

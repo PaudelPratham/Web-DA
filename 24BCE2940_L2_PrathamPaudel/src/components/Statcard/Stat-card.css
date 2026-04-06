@@ -1,0 +1,12 @@
+.stat-card {
+    background-color: #1792cb0f;
+    color: #1792cb;
+    padding: 16px;
+    border-radius: 5px;
+    margin: 8px 0;
+    width: 350px;
+}
+.stat-card h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
